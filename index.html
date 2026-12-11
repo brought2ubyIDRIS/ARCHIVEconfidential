@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Links</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    main {
+      width: min(420px, calc(100% - 32px));
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; }
+    p { margin: 0 0 24px; color: #cbd5e1; }
+    nav {
+      display: grid;
+      gap: 12px;
+    }
+    a {
+      display: block;
+      padding: 14px 18px;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      background: #1e293b;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a:hover, a:focus-visible {
+      background: #334155;
+      outline: 3px solid #38bdf8;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>My Links</h1>
+    <p>Choose a destination</p>
+    <nav aria-label="Personal links">
+      <a href="https://padlet.com/note4sth/my-personal-links-s026ahm350da13qd8nzn">Padlet</a>
+      <a href="https://drive.google.com/drive/u/1/my-drive?hl=en">Google Drive</a>
+    </nav>
+  </main>
+</body>
+</html>
